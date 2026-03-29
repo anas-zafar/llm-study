@@ -1,0 +1,400 @@
+{
+  "run_id": "gpt-oss-120b__zero_shot__t0p7__no_reasoning",
+  "summary": {
+    "total": 39,
+    "correct": 0,
+    "accuracy": 0.0
+  },
+  "questions": {
+    "1": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{6}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "3": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\{1, 2, 3\\}}",
+      "answer_type": "set",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "4": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{512578}\n",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "5": {
+      "score": 0.0,
+      "gold_answer": "$$\\boxed{\\dfrac{(2+\\sqrt{3})^{2^{2-n}}+(2-\\sqrt{3})^{2^{2-n}}}{2}}$$",
+      "answer_type": "variable",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "6": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{1382935444}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "7": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\{0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30\\}}",
+      "answer_type": "set",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "8": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\frac{{15} + 5\\sqrt{5}}{6} \\cdot \\sqrt[3]{{14} - 6\\sqrt{5}}}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "9": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{6}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "10": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{-9126}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "11": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{10}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "12": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\frac{3}{5} \\cdot \\sqrt{{4678570} + {2280}\\sqrt{4210702}}}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "13": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\frac{33497570861567}{2}}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "14": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{59}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "15": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\frac{9\\sqrt{3}}{2}}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "16": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{68}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "17": {
+      "gold_answer": "\\boxed{2016}",
+      "answer_type": "number",
+      "extracted_answer": "\\boxed{5051}",
+      "extracted_answer_cut": "\\boxed{5051}",
+      "verify_original": false,
+      "verify_cut": false,
+      "error": null,
+      "score": 0.0
+    },
+    "18": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\frac{\\sqrt{3}}{45}}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "19": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{666}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "20": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{120}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "21": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{230}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "22": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\frac{208\\cdot 3^{1/4}}{21}}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "23": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{-1}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "28": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{42}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "29": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\frac{21}{103}}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "30": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{3736}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "31": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{2295}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "32": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{225}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "33": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{34}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "34": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\frac{3(16+(\\sqrt[3]{7+4\\sqrt{3}}+\\sqrt[3]{7-4\\sqrt{3}}-1)^2)}{32(\\sqrt[3]{7+4\\sqrt{3}}+\\sqrt[3]{7-4\\sqrt{3}}-1)}}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "35": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{7657}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "36": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{343}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "37": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\frac{(a-b)(a-c)(b-c)}{8}\\cdot \\left( \\frac{(a+b-c)(a-b+c)(-a+b+c)}{2abc-(a+b-c)(a-b+c)(-a+b+c)} \\right)^3}",
+      "answer_type": "variable",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "43": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{\\{40, 64, 75, 100, 150\\}}",
+      "answer_type": "set",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "44": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{8281323}\n",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "45": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{{2}^{2026}-1}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "47": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{72}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "48": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{30}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "49": {
+      "score": 0.0,
+      "gold_answer": "$$\n\\boxed{16}\n$$",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    },
+    "50": {
+      "score": 0.0,
+      "gold_answer": "\\boxed{180}",
+      "answer_type": "number",
+      "extracted_answer": null,
+      "extracted_answer_cut": null,
+      "verify_original": null,
+      "verify_cut": null,
+      "error": "API error during generation"
+    }
+  }
+}
